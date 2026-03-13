@@ -1,12 +1,12 @@
 # Rebuilt code scaffold for the uploaded MobiHoc paper
 
-This is a **from-scratch reconstruction**, not the lost original repository.
+This is a **from-scratch construction** for my paper.
 It mirrors the paper's optimization structure, variables, and experiment workflow:
 
 - Stage-1 local processing, including partial HE cost modeling
 - Uplink/downlink FDMA transmission with jammer interference
 - Stable-diffusion inference-step utility and latency fitting
-- AO-style optimization over `(lambda, g, p)` and `(B, P, S)`
+- AO-style optimization over `($\lambda$, g, p)` and `(B, P, S)`
 - Baselines used in the paper: fair, random, optimize-one-block-only, proposed AO
 - Plot scripts for the main system curves, jamming curve, and leakage proxy
 
